@@ -1,0 +1,6 @@
+/.vs
+/StudentManagement.API/bin
+/StudentManagement.API/obj
+/StudentManagement.Infrastructure/bin
+/StudentManagement.Infrastructure/obj
+/StudentManagement.Core/obj
